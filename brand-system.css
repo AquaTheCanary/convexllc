@@ -1,8 +1,6 @@
 /* CONVEX BRAND SYSTEM — shared corporate and legal surfaces */
 :root{color-scheme:light!important;--bg:#f3f6ff;--panel:#fff;--line:#dce4f5;--muted:#687694;--white:#202a49;--blue:#536fe8;--cv-purple:#8063e8}
-html{background:#f3f6ff!important;color-scheme:light!important}
-body{background:radial-gradient(ellipse at 12% 0%,#dce6ff 0,transparent 35%),radial-gradient(ellipse at 94% 8%,#d8f6ef 0,transparent 30%),#f3f6ff!important;color:#202a49!important}
-nav{border-color:#dce4f5!important}
+html{background:#f3f6ff!important;color-scheme:light!important}nav{border-color:#dce4f5!important}
 .logo{color:#202a49!important}.symbol{background:linear-gradient(145deg,#6f88f1,#45c6b3)!important;box-shadow:0 8px 24px #5a7fe044!important}
 .navright{color:#647392!important}.navright a:hover{color:#526fe8!important}
 .hero{padding:clamp(72px,10vw,112px) 0 86px!important}.eyebrow{background:#e9efff!important;border:1px solid #d6e0ff!important;color:#5369cf!important}
