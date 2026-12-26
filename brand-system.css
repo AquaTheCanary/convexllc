@@ -3,10 +3,11 @@ body {
     background-image:
         url("Convex Logo - NO BG-1.png");
 
-    background-size: cover;
+    background-size: fill;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    opacity: 50%;
 }
 :root{color-scheme:light!important;--bg:#f3f6ff;--panel:#fff;--line:#dce4f5;--muted:#687694;--white:#202a49;--blue:#536fe8;--cv-purple:#8063e8}
 html{background:#f3f6ff!important;color-scheme:light!important}nav{border-color:#dce4f5!important}
