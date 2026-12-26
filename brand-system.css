@@ -3,7 +3,7 @@ body {
     background-color: #0b1220;
 
     background-image:
-        linear-gradient(#0b122080, #0b122099),
+        linear-gradient(#dceaf7, #dceaf7),
         url("Convex Logo - NO BG-1.png");
 
     background-size: contain;
